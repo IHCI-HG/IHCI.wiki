@@ -5,8 +5,7 @@
 
 项目API管理文档采用rap在线文档管理工具
 
-    进入方法：在 http://rapapi.org/org/team/teams.do   搜索IHCI团队
-    注册之后申请进入团队
+    进入方法：在 http://rapapi.org/org/team/teams.do 上注册账号，发用户名给我，我给权限
 
 接口地址为
 
