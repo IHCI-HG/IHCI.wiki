@@ -12,10 +12,14 @@
 
     http://rapapi.org/workspace/myWorkspace.do?projectId=24695#245491
 
-# 接口命名规范
-
-
 # API请求规范
+
+api请求只做两种
+get 或者 post
+请求格式最好是简明的
+有字段传字段就行了
+
+
 ## API地址
  所有API请求地址统一为如下格式:
 
